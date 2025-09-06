@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1082231393995",
+    "project_id": "chatapp-a1fce",
+    "storage_bucket": "chatapp-a1fce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1082231393995:android:319c8689fc521ba338d54e",
+        "android_client_info": {
+          "package_name": "com.aghrib.chat.app.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNrG083bH6yJJoRPmB90V-kS58CoqdmIs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
